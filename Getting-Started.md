@@ -13,13 +13,15 @@ helm repo update
 
 ### Basic Installation
 
-* Prometheus Metrics Endpoint: `http://policy-reporter:2112/metrics`
+* Prometheus Metrics Service Endpoint: `http://policy-reporter:2112/metrics`
 
 ```bash
 helm install policy-reporter policy-reporter/policy-reporter -n policy-reporter --create-namespace
 ```
 
 ### Installation including the Policy Reporter UI
+
+* Policy Reporter UI Service Endpoint:  `http://policy-reporter-ui:8080`
 
 ```bash
 helm install policy-reporter policy-reporter/policy-reporter --set ui.enabled=true -n policy-reporter --create-namespace
@@ -30,6 +32,8 @@ Accessing via Port Forward
 ```bash
 kubectl port-forward service/policy-reporter-ui 8082:8080 -n policy-reporter
 ```
+
+Open http://localhost:8082/ in your browser.
 
 ### Installation including the Monitoring Stack
 
