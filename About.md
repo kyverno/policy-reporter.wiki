@@ -7,9 +7,14 @@ Policy Reporter is build on top of the [Policy Report Proposal](https://github.c
 [Policy Reporter UI](https://github.com/fjogeleit/policy-reporter-ui) is a graphical Interface AddOn to show the current state of PolicyReports in Charts and Tables.
 
 ### Screenshots
+<kbd>
+<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/dashboard.png?raw=true" alt="Policy Reporter UI - Dashboard">
+</kbd>
 
-<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/dashboard.png?raw=true" style="border: 1px solid #000" alt="Policy Reporter UI - Dashboard">
+<kbd>
+<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/policy-report.png?raw=true" alt="Policy Reporter UI - PolicyReport Details">
+</kbd>
 
-<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/policy-report.png?raw=true" style="border: 1px solid #000" alt="Policy Reporter UI - PolicyReport Details">
-
-<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/cluster-policy-report.png?raw=true" style="border: 1px solid #000" alt="Policy Reporter UI - ClusterPolicyReport Details">
+<kbd>
+<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/cluster-policy-report.png?raw=true" alt="Policy Reporter UI - ClusterPolicyReport Details">
+</kbd>
