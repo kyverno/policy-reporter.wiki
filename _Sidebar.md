@@ -3,3 +3,4 @@
 ### [Policy Reporter UI](https://github.com/fjogeleit/policy-reporter/wiki/policy-reporter-ui)
 ### [Targets](https://github.com/fjogeleit/policy-reporter/wiki/targets)
 * ### [Grafana Loki](https://github.com/fjogeleit/policy-reporter/wiki/grafana-loki)
+* ### [Elasticsearch](https://github.com/fjogeleit/policy-reporter/wiki/elasticsearch)
