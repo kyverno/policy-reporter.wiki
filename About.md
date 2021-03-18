@@ -8,8 +8,8 @@ Policy Reporter is build on top of the [Policy Report Proposal](https://github.c
 
 ### Screenshots
 
-![Dashboard](https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/dashboard.png?raw=true)
+<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/dashboard.png?raw=true" style="border: 1px solid #000" alt="Policy Reporter UI - Dashboard">
 
-![Policy Reports](https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/policy-report.png?raw=true)
+<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/policy-report.png?raw=true" style="border: 1px solid #000" alt="Policy Reporter UI - PolicyReport Details">
 
-![ClusterPolicyReports](https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/cluster-policy-report.png?raw=true)
+<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/cluster-policy-report.png?raw=true" style="border: 1px solid #000" alt="Policy Reporter UI - ClusterPolicyReport Details">
