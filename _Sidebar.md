@@ -2,4 +2,4 @@
 * ### [Getting Started](https://github.com/fjogeleit/policy-reporter/wiki/getting-started)
 * ### [Policy Reporter UI](https://github.com/fjogeleit/policy-reporter/wiki/policy-reporter-ui)
 * ### [Targets](https://github.com/fjogeleit/policy-reporter/wiki/targets)
-  * #### [Loki](https://github.com/fjogeleit/policy-reporter/wiki/loki)
+  * ### [Loki](https://github.com/fjogeleit/policy-reporter/wiki/loki)
