@@ -61,6 +61,7 @@ data:
   default: debug
   check-label-app: warning
   require-ns-labels: warning
+```
 
 ## Screenshots
 
