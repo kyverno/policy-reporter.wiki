@@ -1,4 +1,4 @@
-Policy Reporter uses the Loki REST API to send new PolicyReport Results directly. It sends beside the Message all available information as labels like Policy Name, Rule, Resource Name, etc. Each events also sends a special label called "source" with the value "policy-reporter". So, its easy fo query all messages from Policy Reporter with the Loki Query `{source="policy-reporter"}`
+Policy Reporter uses the Loki REST API to send new PolicyReport Results directly. It sends beside the Message all available information as labels like Policy Name, Rule, Resource Name, etc. Each event also sends a special label called "source" with the value "policy-reporter". So, its easy fo query all messages from Policy Reporter with the Loki Query `{source="policy-reporter"}`
 
 ## Installation and Configuration
 
