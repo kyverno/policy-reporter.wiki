@@ -1,6 +1,6 @@
 ## How it works
 
-Policy Reporter UI is an additional application and communicate with Policy Reporter over the optional REST API. By installing Policy Reporter UI along with the Policy Reporter Helm Chart, the REST API will be automatically enabled.
+Policy Reporter UI is an additional application and communicate with Policy Reporter over the optional REST API. By installing the UI along with the Policy Reporter Helm Chart, the REST API will be automatically enabled.
 
 ## Installation with Helm
 
