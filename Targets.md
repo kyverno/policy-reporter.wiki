@@ -61,3 +61,21 @@ data:
   default: debug
   check-label-app: warning
   require-ns-labels: warning
+
+## Screenshots
+
+### Loki
+
+![Grafana Loki](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/grafana-loki.png?raw=true)
+
+### Elasticsearch
+
+![Elasticsearch](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/elasticsearch.png?raw=true)
+
+### Slack
+
+![Slack](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/slack.png?raw=true)
+
+### Discord
+
+![Discord](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/discord.png?raw=true)
