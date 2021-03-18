@@ -1,0 +1,26 @@
+## How it works
+
+Policy Reporter UI is an additional application and communicate with Policy Reporter over the optional REST API. By installing Policy Reporter UI along with the Policy Reporter Helm Chart, the REST API will be automatically enabled.
+
+## Installation with Helm
+
+```bash
+helm repo add policy-reporter https://fjogeleit.github.io/policy-reporter
+helm repo update
+```
+
+```bash
+helm install policy-reporter policy-reporter/policy-reporter --set ui.enabled=true -n policy-reporter --create-namespace
+```
+
+Accessing via Port Forward
+
+```bash
+kubectl port-forward service/policy-reporter-ui 8082:8080 -n policy-reporter
+```
+
+Open http://localhost:8082/ in your browser.
+
+## Customization
+
+
