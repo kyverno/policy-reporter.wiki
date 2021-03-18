@@ -25,3 +25,9 @@ target:
     minimumPriority: ""
     skipExistingOnStartup: true
 ```
+
+### Screenshot
+<kbd>
+<img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/elasticsearch.png?raw=true" alt="Elasticsearch">
+</kbd>
+<br><br>
