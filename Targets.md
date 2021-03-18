@@ -1,4 +1,4 @@
-Policy Reporter supports different targets to send new PolicyReport Results too. You can configure as many targets you want.
+Policy Reporter supports different targets to send new PolicyReport Results too. You can configure as many targets as you want.
 
 Currently supported are:
 * [Grafana Loki](https://grafana.com/oss/loki/)
