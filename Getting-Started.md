@@ -40,9 +40,9 @@ kubectl port-forward service/policy-reporter-ui 8082:8080 -n policy-reporter
 helm install policy-reporter policy-reporter/policy-reporter --set monitoring.enabled=true -n policy-reporter --create-namespace
 ```
 
-### Installation including Notifcations to Loki
+### Installation including Notifcations to Grafana Loki
 
-* Send new PolicyReport Results to Loki
+* Send new PolicyReport Results to Grafana Loki
 
 ```bash
 helm install policy-reporter policy-reporter/policy-reporter --set target.loki.host=http://loki:3100 -n policy-reporter --create-namespace
