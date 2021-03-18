@@ -30,3 +30,10 @@ target:
     minimumPriority: ""
     skipExistingOnStartup: true
 ```
+
+### Screenshot
+
+<kbd>
+<img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/grafana-loki.png?raw=true" alt="Grafana Loki">
+</kbd>
+<br><br>
