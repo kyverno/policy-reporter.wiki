@@ -23,4 +23,14 @@ Open http://localhost:8082/ in your browser.
 
 ## Customization
 
+The UI Subchart provides its own [`values.yaml`](https://github.com/fjogeleit/policy-reporter/blob/main/charts/policy-reporter/charts/ui/values.yaml) with various possible customization options.
+
+## Screenshots
+
+
+![Dashboard](https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/dashboard.png?raw=true)
+
+![Policy Reports](https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/policy-report.png?raw=true)
+
+![ClusterPolicyReports](https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/cluster-policy-report.png?raw=true)
 
