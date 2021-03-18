@@ -10,11 +10,11 @@ Policy Reporter is build on top of the [Policy Report Proposal](https://github.c
 <kbd>
 <img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/dashboard.png?raw=true" alt="Policy Reporter UI - Dashboard">
 </kbd>
-
+<br><br>
 <kbd>
 <img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/policy-report.png?raw=true" alt="Policy Reporter UI - PolicyReport Details">
 </kbd>
-
+<br><br>
 <kbd>
 <img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/cluster-policy-report.png?raw=true" alt="Policy Reporter UI - ClusterPolicyReport Details">
 </kbd>
