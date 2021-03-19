@@ -1,5 +1,13 @@
 All configurations are available under the `monitoring` SubChart Prefix.
 
+## PolicyReport Overview Dashboard
+
+| Value | Default |
+|-------|---------|
+| policyReportOverview.failingSummaryRow.height | 8 |
+| policyReportOverview.failingTimeline.height | 10 |
+| policyReportOverview.failingPolicyRuleTable.height | 10 |
+| policyReportOverview.failingClusterPolicyRuleTable.height | 10 |
 ## PolicyReport Details Dashboard
 
 | Value | Default |
@@ -33,15 +41,6 @@ All configurations are available under the `monitoring` SubChart Prefix.
 | clusterPolicyReportDetails.warningTable.height | 4 |
 | clusterPolicyReportDetails.errorTable.enabled | true |
 | clusterPolicyReportDetails.errorTable.height | 4 |
-
-## PolicyReport Overview Dashboard
-
-| Value | Default |
-|-------|---------|
-| policyReportOverview.failingSummaryRow.height | 8 |
-| policyReportOverview.failingTimeline.height | 10 |
-| policyReportOverview.failingPolicyRuleTable.height | 10 |
-| policyReportOverview.failingClusterPolicyRuleTable.height | 10 |
 
 ## Example Configuration
 
