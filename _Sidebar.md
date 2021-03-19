@@ -4,3 +4,6 @@
 ### [Targets](https://github.com/fjogeleit/policy-reporter/wiki/targets)
 * ### [Grafana Loki](https://github.com/fjogeleit/policy-reporter/wiki/grafana-loki)
 * ### [Elasticsearch](https://github.com/fjogeleit/policy-reporter/wiki/elasticsearch)
+* ### [Slack](https://github.com/fjogeleit/policy-reporter/wiki/slack)
+* ### [Discord](https://github.com/fjogeleit/policy-reporter/wiki/discord)
+* ### [MS Teams](https://github.com/fjogeleit/policy-reporter/wiki/ms-teams)
