@@ -92,6 +92,6 @@ data:
 
 ### MS Teams
 <kbd>
-<img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/ms-teams.png?raw=true" alt="Discord">
+<img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/ms-teams.png?raw=true" alt="MS Teams">
 </kbd>
 <br><br>
