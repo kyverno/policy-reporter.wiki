@@ -7,3 +7,4 @@
   * [Slack](https://github.com/fjogeleit/policy-reporter/wiki/slack)
   * [Discord](https://github.com/fjogeleit/policy-reporter/wiki/discord)
   * [MS Teams](https://github.com/fjogeleit/policy-reporter/wiki/ms-teams)
+* [Prometheus Operator Integration](https://github.com/fjogeleit/policy-reporter/wiki/prometheus-operator-integration)
