@@ -2,6 +2,16 @@ Policy Reporter includes an optional `monitoring` Sub Charts for integration int
 
 Each Dashboard can be customized via the Helm Chart. It is possible to remove unused charts and tables as well configure the hight of different components.
 
+## Installing Policy Reporter with Monitoring Stack
+
+* Enable the Monitoring by setting `monitoring.enabled` to `true`.
+    * Change the `namespace` to your required monitoring namespace by changing `monitoring.namespace` (default: `cattle-dashboards`)
+    * With `monitoring.serviceMonitor.labels` you can add additional labels to the `ServiceMonitor`. This helps to match the `serviceMonitorSelector` configuration of your Prometheus resource
+
+```bash
+helm install policy-reporter policy-reporter/policy-reporter --set monitoring.enabled=true --set monitoring.namespace=cattle-dashboards -n policy-reporter --create-namespace
+```
+
 ## Screenshots
 
 ![PolicyReporter Grafana Dashboard](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/policy-reports-dashboard.png?raw=true)
