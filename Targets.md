@@ -5,6 +5,7 @@ Currently supported are:
 * [Elasticsearch](https://www.elastic.co/elasticsearch)
 * [Discord](https://discord.com/)
 * [Slack](https://slack.com/)
+* [MS Teams](https://www.microsoft.com/microsoft-teams/)
 
 ## Policy Priorities
 
@@ -86,5 +87,11 @@ data:
 ### Discord
 <kbd>
 <img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/discord.png?raw=true" alt="Discord">
+</kbd>
+<br><br>
+
+### MS Teams
+<kbd>
+<img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/ms-teams.png?raw=true" alt="Discord">
 </kbd>
 <br><br>
