@@ -21,4 +21,4 @@ target:
 
 ## Example
 
-![MS Teams](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/teams.png?raw=true)
+![MS Teams](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/ms-teams.png?raw=true)
