@@ -6,7 +6,7 @@ Currently supported are:
 * [Discord](https://discord.com/)
 * [Slack](https://slack.com/)
 * [MS Teams](https://www.microsoft.com/microsoft-teams/)
-* [Policy Reporter UI](https://www.microsoft.com/policy-reporter-ui-log/)
+* [Policy Reporter UI](https://github.com/fjogeleit/policy-reporter/wiki/Policy-Reporter-UI)
 
 ## Policy Priorities
 
