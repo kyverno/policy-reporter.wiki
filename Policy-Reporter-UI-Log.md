@@ -23,4 +23,6 @@ target:
 
 ## Example
 
-![Policy Reporter UI](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/policy-reporter-ui-log.png?raw=true)
+<kbd>
+<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/log.png?raw=true" alt="Policy Reporter UI - Log">
+</kbd>
