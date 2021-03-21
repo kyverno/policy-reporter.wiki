@@ -99,6 +99,6 @@ data:
 
 ### Policy Reporter UI
 <kbd>
-<img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/policy-reporter-ui.png?raw=true" alt="Policy Reporter UI">
+<img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/policy-reporter-ui-log.png?raw=true" alt="Policy Reporter UI">
 </kbd>
 <br><br>
