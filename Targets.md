@@ -96,3 +96,9 @@ data:
 <img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/ms-teams.png?raw=true" alt="MS Teams">
 </kbd>
 <br><br>
+
+### Policy Reporter UI
+<kbd>
+<img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/policy-reporter-ui.png?raw=true" alt="Policy Reporter UI">
+</kbd>
+<br><br>
