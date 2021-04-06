@@ -33,7 +33,7 @@ policyPriorities:
 
 ### Self managed ConfigMap
 
-Create a ConfigMap in your ReleaseNamespace with the name `policy-reporter-priorities`. Configure each priority as value with the __Policyname__ as key and the __Priority__ as value.
+Create a ConfigMap in your ReleaseNamespace with the name `policy-reporter-priorities`. Configure each priority as entry with the __Policyname__ as key and the __Priority__ as value.
 
 #### Enable Policy Priorities
 
