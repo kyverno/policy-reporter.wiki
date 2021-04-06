@@ -10,9 +10,9 @@ Currently supported are:
 
 ## Policy Priorities
 
-By default PolicyReports have no priority for Results. So every passed rule validation will be processed as notice, a failed validation is processed as error. To customize this behavior you can configure a mapping from policies to fail priority. This makes it possible to send a rule violation as `debug`, `info`, `warning` or `error`.
+By default PolicyReports have no priority for Results. So every passed rule validation will be processed as notice, a failed validation is processed as error. To customize this behavior you can configure a mapping from policies to fail priority. This makes it possible to send a rule violation as `debug`, `info`, `warning`, `critical` or `error`.
 
-A special mapping key __default__ is supported. The __default__ configuration can be used to set another global default priority instead of `error`.
+A special mapping key __default__ is supported. The __default__ configuration can be used to set another global default priority instead of `warning`.
 
 ### Configuration
 
@@ -27,8 +27,8 @@ Configure `mapping` under `policyPriorities` with a mapping of __Policyname__ an
 policyPriorities:
   enabled: true
   mapping:
-    default: warning
-    require-ns-labels: error
+    default: info
+    require-ns-labels: critical
 ```
 
 ### Self managed ConfigMap
