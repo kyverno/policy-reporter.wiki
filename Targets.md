@@ -10,7 +10,7 @@ Currently supported are:
 
 ## Policy Priorities
 
-By default PolicyReports have no priority for Results. So every passed rule validation will be processed as notice, a failed validation is processed as error. To customize this behavior you can configure a mapping from policies to fail priority. This makes it possible to send a rule violation as `debug`, `info`, `warning`, `critical` or `error`.
+By default PolicyReports have no priority for Results. So every passed rule validation will be processed as notice, a failed validation is processed as `warning`. To customize this behavior you can configure a mapping from policies to fail priority. This makes it possible to send a rule violation as `debug`, `info`, `warning`, `critical` or `error`.
 
 A special mapping key __default__ is supported. The __default__ configuration can be used to set another global default priority instead of `warning`.
 
