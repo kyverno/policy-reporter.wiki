@@ -1,6 +1,6 @@
-Policy Reporter includes an optional `monitoring` Sub Charts for integration into the <a href="https://github.com/prometheus-community/helm-charts/tree/main/charts/kube-prometheus-stack" target="_blank">Prometheus Operator</a>. This Subcharts provides an `ServiceMonitor` for Policy Reporter's Prometheus Metrics API and 3 different Dashboards for a general overview and detailed information about Policy Validation - and ClusterPolicy Validation Results.
+Policy Reporter includes an optional `monitoring` Sub Charts for integration into the <a href="https://github.com/prometheus-community/helm-charts/tree/main/charts/kube-prometheus-stack" target="_blank">Prometheus Operator</a>. This Subcharts provides an `ServiceMonitor` for Policy Reporter's Prometheus Metrics API and 3 different Dashboards for a general overview and detailed information about Policy Validation- and ClusterPolicy Validation Results.
 
-Each Dashboard can be customized via the Helm Chart. It is possible to remove unused charts and tables as well configure the hight of different components.
+Each Dashboard can be customized via the Helm Chart. It is possible to remove unused charts and tables as well as configure the height of different components.
 
 ## Installing Policy Reporter with Monitoring Stack
 
