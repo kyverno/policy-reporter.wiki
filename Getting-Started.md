@@ -19,6 +19,15 @@ helm repo update
 helm install policy-reporter policy-reporter/policy-reporter -n policy-reporter --create-namespace
 ```
 
+#### Change CRD Version
+
+* Upcoming Versions of Kyverno will use the new CRD Version `v1alpha2`
+* You can use the Hem Value `crdVersion` to change the used version.
+
+```bash
+helm install policy-reporter policy-reporter/policy-reporter --set crdVersion=v1alpha2 -n policy-reporter --create-namespace
+```
+
 ### Installation including the Policy Reporter UI
 
 * Policy Reporter UI Service Endpoint:  `http://policy-reporter-ui:8080`
