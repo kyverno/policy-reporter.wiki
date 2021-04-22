@@ -21,7 +21,7 @@ helm install policy-reporter policy-reporter/policy-reporter -n policy-reporter 
 
 #### Change CRD Version
 
-* Upcoming Versions of Kyverno will use the new CRD Version `v1alpha2`
+* Upcoming Versions of Kyverno will use the new CRD Version `v1alpha2` (current and default version is `v1alpha1`)
 * You can use the Helm Value `crdVersion` to change the used version.
 
 ```bash
