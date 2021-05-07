@@ -59,7 +59,7 @@ The UI Subchart provides its own [`values.yaml`](https://github.com/fjogeleit/po
 <kbd>
 <img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/policy-reporter-ui-log.png?raw=true" alt="Policy Reporter UI - Log">
 </kbd>
-
+<br><br>
 <kbd>
 <img src="https://github.com/fjogeleit/policy-reporter-kyverno-plugin/blob/main/docs/images/details.png?raw=true" alt="Policy Reporter UI - Kyverno Dashboard">
 </kbd>
