@@ -25,6 +25,10 @@ Open http://localhost:8082/ in your browser.
 
 The Kyverno Plugin extend the Policy Reporter UI with a Kyverno specific Dashboard. It provides information about your current policies and related validation results.
 
+### Configuration
+
+The Kyverno Plugin runs as separated microservice with its own Subchart. To enable this subchart set `kyvernoPlugin.enabled` to `true`. This microservice can be used together with the Policy Reporter UI as well as the Monitoring Stack. To enable the Plugin in Policy Reporter UI set `ui.plugins.kyverno` to `true`.
+
 ### Helm Installtion with Kyverno Plugin enabled
  
 ```bash
