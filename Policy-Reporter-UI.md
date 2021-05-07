@@ -29,7 +29,7 @@ The Kyverno Plugin extend the Policy Reporter UI with a Kyverno specific Dashboa
 
 The Kyverno Plugin runs as separated microservice with its own Subchart. To enable this subchart set `kyvernoPlugin.enabled` to `true`. This microservice can be used together with the Policy Reporter UI as well as the Monitoring Stack. To enable the Plugin in Policy Reporter UI set `ui.plugins.kyverno` to `true`.
 
-### Helm Installtion with Kyverno Plugin enabled
+### Install Policy Reporter UI with Kyverno Plugin enabled
  
 ```bash
 helm install policy-reporter policy-reporter/policy-reporter --set kyvernoPlugin.enabled=true --set ui.enabled=true --set ui.plugins.kyverno=true -n policy-reporter --create-namespace
