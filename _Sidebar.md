@@ -10,4 +10,3 @@
   * [Policy Reporter UI](https://github.com/fjogeleit/policy-reporter/wiki/policy-reporter-ui-log)
 * [Prometheus Operator Integration](https://github.com/fjogeleit/policy-reporter/wiki/prometheus-operator-integration)
   * [Customization](https://github.com/fjogeleit/policy-reporter/wiki/customization)
-# * [Troubleshooting](https://github.com/fjogeleit/policy-reporter/wiki/Troubleshooting)
