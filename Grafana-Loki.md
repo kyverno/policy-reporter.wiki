@@ -17,7 +17,7 @@ target:
 
 ### Additional Configurations
 
-* Configure `target.loki.minimumPriority` to send only results with the configured minimumPriority or above, empty means all results. (info < warning < error)
+* Configure `target.loki.minimumPriority` to send only results with the configured minimumPriority or above, empty means all results. (info < warning < critical < error)
 * Configure `target.loki.skipExistingOnStartup` to skip all results who already existed before the Policy Reporter started (default: `true`).
 
 ### Example Configuration
