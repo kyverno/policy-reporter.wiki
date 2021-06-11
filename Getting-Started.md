@@ -16,8 +16,8 @@ helm repo update
 * Prometheus Metrics Service Endpoint: `http://policy-reporter:2112/metrics`
 
 * PolicyReport REST Endpoint: `http://policy-reporter:8080/policy-reports`
-* PolicyReport REST Endpoint: `http://policy-reporter:8080/cluster-policy-reports`
-* PolicyReport REST Endpoint: `http://policy-reporter:8080/targets`
+* ClusterPolicyReport REST Endpoint: `http://policy-reporter:8080/cluster-policy-reports`
+* Configured Targets REST Endpoint: `http://policy-reporter:8080/targets`
 
 ```bash
 helm install policy-reporter policy-reporter/policy-reporter -n policy-reporter --create-namespace
