@@ -5,6 +5,8 @@ Policy Reporter is build on top of the [Policy Report Proposal](https://github.c
 ### Resources
 
 * [[Video] Rawkode Live: Hands on Policy Reporter](https://www.youtube.com/watch?v=ZrOtTELNLyg)
+* [[Video] 37. #EveryoneCanContribute cafe: Policy reporter for Kyverno
+](https://youtu.be/1mKywg9f5Fw)
 * [[Blog] Monitor Security and Best Practices with Kyverno and Policy Reporte](https://blog.webdev-jogeleit.de/blog/monitor-security-with-kyverno-and-policy-reporter/)
 
 ## Policy Reporter UI
