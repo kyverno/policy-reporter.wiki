@@ -21,4 +21,4 @@ target:
 
 ## Example
 
-![Discord](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/discord.png?raw=true)
+![Discord](https://github.com/kyverno/policy-reporter/blob/main/docs/images/discord.png?raw=true)
