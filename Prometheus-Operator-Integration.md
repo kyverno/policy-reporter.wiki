@@ -14,8 +14,8 @@ helm install policy-reporter policy-reporter/policy-reporter --set monitoring.en
 
 ## Screenshots
 
-![PolicyReporter Grafana Dashboard](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/policy-reports-dashboard.png?raw=true)
+![PolicyReporter Grafana Dashboard](https://github.com/kyverno/policy-reporter/blob/main/docs/images/policy-reports-dashboard.png?raw=true)
 
-![PolicyReporter Details Grafana Dashboard](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/policy-details.png?raw=true)
+![PolicyReporter Details Grafana Dashboard](https://github.com/kyverno/policy-reporter/blob/main/docs/images/policy-details.png?raw=true)
 
-![ClusterPolicyReporter Details Grafana Dashboard](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/cluster-policy-details.png?raw=true)
+![ClusterPolicyReporter Details Grafana Dashboard](https://github.com/kyverno/policy-reporter/blob/main/docs/images/cluster-policy-details.png?raw=true)
