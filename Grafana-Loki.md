@@ -34,6 +34,6 @@ target:
 ### Screenshot
 
 <kbd>
-<img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/grafana-loki.png?raw=true" alt="Grafana Loki">
+<img src="https://github.com/kyverno/policy-reporter/blob/main/docs/images/grafana-loki.png?raw=true" alt="Grafana Loki">
 </kbd>
 <br><br>
