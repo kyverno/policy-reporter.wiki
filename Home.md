@@ -11,7 +11,7 @@ Policy Reporter is build on top of the [Policy Report Proposal](https://github.c
 
 ## Policy Reporter UI
 
-[Policy Reporter UI](https://github.com/fjogeleit/policy-reporter-ui) is a graphical Interface AddOn to show the current state of PolicyReports in Charts and Tables.
+[Policy Reporter UI](https://github.com/kyverno/policy-reporter-ui) is a graphical Interface AddOn to show the current state of PolicyReports in Charts and Tables.
 
 ### Screenshots
 <kbd>
