@@ -5,7 +5,7 @@ Policy Reporter UI is an additional application and communicate with Policy Repo
 ## Installation with Helm
 
 ```bash
-helm repo add policy-reporter https://fjogeleit.github.io/policy-reporter
+helm repo add policy-reporter https://kyverno.github.io/policy-reporter
 helm repo update
 ```
 
@@ -45,28 +45,28 @@ Open http://localhost:8082/ in your browser.
 
 ## Customization
 
-The UI Subchart provides its own [`values.yaml`](https://github.com/fjogeleit/policy-reporter/blob/main/charts/policy-reporter/charts/ui/values.yaml) with various possible customization options.
+The UI Subchart provides its own [`values.yaml`](https://github.com/kyverno/policy-reporter/blob/main/charts/policy-reporter/charts/ui/values.yaml) with various possible customization options.
 
 ## Screenshots
 
 <kbd>
-<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/dashboard.png?raw=true" alt="Policy Reporter UI - Dashboard">
+<img src="https://github.com/kyverno/policy-reporter-ui/blob/main/docs/images/dashboard.png?raw=true" alt="Policy Reporter UI - Dashboard">
 </kbd>
 <br><br>
 <kbd>
-<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/policy-report.png?raw=true" alt="Policy Reporter UI - PolicyReport Details">
+<img src="https://github.com/kyverno/policy-reporter-ui/blob/main/docs/images/policy-report.png?raw=true" alt="Policy Reporter UI - PolicyReport Details">
 </kbd>
 <br><br>
 <kbd>
-<img src="https://github.com/fjogeleit/policy-reporter-ui/blob/main/docs/images/cluster-policy-report.png?raw=true" alt="Policy Reporter UI - ClusterPolicyReport Details">
+<img src="https://github.com/kyverno/policy-reporter-ui/blob/main/docs/images/cluster-policy-report.png?raw=true" alt="Policy Reporter UI - ClusterPolicyReport Details">
 </kbd>
 <br><br>
 <kbd>
-<img src="https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/policy-reporter-ui-log.png?raw=true" alt="Policy Reporter UI - Log">
+<img src="https://github.com/kyverno/policy-reporter/blob/main/docs/images/policy-reporter-ui-log.png?raw=true" alt="Policy Reporter UI - Log">
 </kbd>
 <br><br>
-<img src="https://github.com/fjogeleit/policy-reporter-kyverno-plugin/blob/main/docs/images/dashboard.png?raw=true" alt="Policy Reporter UI - Kyverno Dashboard">
-<img src="https://github.com/fjogeleit/policy-reporter-kyverno-plugin/blob/main/docs/images/yaml-view.png?raw=true" alt="Policy Reporter UI - Kyverno YAML View">
+<img src="https://github.com/kyverno/policy-reporter-kyverno-plugin/blob/main/docs/images/dashboard.png?raw=true" alt="Policy Reporter UI - Kyverno Dashboard">
+<img src="https://github.com/kyverno/policy-reporter-kyverno-plugin/blob/main/docs/images/yaml-view.png?raw=true" alt="Policy Reporter UI - Kyverno YAML View">
 <kbd>
-<img src="https://github.com/fjogeleit/policy-reporter-kyverno-plugin/blob/main/docs/images/details.png?raw=true" alt="Policy Reporter UI - Kyverno Details Page">
+<img src="https://github.com/kyverno/policy-reporter-kyverno-plugin/blob/main/docs/images/details.png?raw=true" alt="Policy Reporter UI - Kyverno Details Page">
 </kbd>
