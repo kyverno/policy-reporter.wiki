@@ -1,13 +1,13 @@
 ## Installation with Helm
 
-Policy Reporter provides a [Helm Chart](https://github.com/fjogeleit/policy-reporter/tree/main/charts/policy-reporter) and related [Helm Chart Repository](https://fjogeleit.github.io/policy-reporter). The basic installation provides a Prometheus Metrics Endpoint and REST API Endpoints.
+Policy Reporter provides a [Helm Chart](https://github.com/kyverno/policy-reporter/tree/main/charts/policy-reporter) and related [Helm Chart Repository](https://fjogeleit.github.io/policy-reporter). The basic installation provides a Prometheus Metrics Endpoint and REST API Endpoints.
 
-To add optional features like the Policy Reporter UI, Monitoring Stack for [Prometheus Operator](https://github.com/prometheus-operator/kube-prometheus) or Notifications to Grafana Loki, Elasticsearch, Discord or Slack have a look to the Helm Chart [`values.yaml`](https://github.com/fjogeleit/policy-reporter/blob/main/charts/policy-reporter/values.yaml) and [Subcharts](https://github.com/fjogeleit/policy-reporter/tree/main/charts/policy-reporter/charts)
+To add optional features like the Policy Reporter UI, Monitoring Stack for [Prometheus Operator](https://github.com/prometheus-operator/kube-prometheus) or Notifications to Grafana Loki, Elasticsearch, Discord or Slack have a look to the Helm Chart [`values.yaml`](https://github.com/kyverno/policy-reporter/blob/main/charts/policy-reporter/values.yaml) and [Subcharts](https://github.com/kyverno/policy-reporter/tree/main/charts/policy-reporter/charts)
 
 ### Add the Helm Repository
 
 ```bash
-helm repo add policy-reporter https://fjogeleit.github.io/policy-reporter
+helm repo add policy-reporter https://kyverno.github.io/policy-reporter
 helm repo update
 ```
 
