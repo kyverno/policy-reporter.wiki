@@ -21,4 +21,4 @@ target:
 
 ## Example
 
-![Slack](https://github.com/fjogeleit/policy-reporter/blob/main/docs/images/slack.png?raw=true)
+![Slack](https://github.com/kyverno/policy-reporter/blob/main/docs/images/slack.png?raw=true)
