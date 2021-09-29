@@ -7,6 +7,7 @@
   * [Slack](https://github.com/kyverno/policy-reporter/wiki/slack)
   * [Discord](https://github.com/kyverno/policy-reporter/wiki/discord)
   * [MS Teams](https://github.com/kyverno/policy-reporter/wiki/ms-teams)
+  * [Yandex](https://github.com/kyverno/policy-reporter/wiki/yandex)
   * [Policy Reporter UI](https://github.com/kyverno/policy-reporter/wiki/policy-reporter-ui-log)
 * [Prometheus Operator Integration](https://github.com/kyverno/policy-reporter/wiki/prometheus-operator-integration)
   * [Customization](https://github.com/kyverno/policy-reporter/wiki/customization)
