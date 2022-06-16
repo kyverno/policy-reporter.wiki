@@ -13,11 +13,7 @@ helm repo update
 
 ### Basic Installation
 
-* Prometheus Metrics Service Endpoint: `http://policy-reporter:2112/metrics`
-
-* PolicyReport REST Endpoint: `http://policy-reporter:8080/policy-reports`
-* ClusterPolicyReport REST Endpoint: `http://policy-reporter:8080/cluster-policy-reports`
-* Configured Targets REST Endpoint: `http://policy-reporter:8080/targets`
+See [API Reference for Details](https://kyverno.github.io/policy-reporter/core/07-api-reference)
 
 ```bash
 helm install policy-reporter policy-reporter/policy-reporter -n policy-reporter --create-namespace
